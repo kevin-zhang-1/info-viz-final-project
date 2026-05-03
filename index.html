@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Labor Substitution Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="intro" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">Information Visualization Final Project</p>
+          <h1 id="page-title">AI Labor Substitution Across Industries</h1>
+        </div>
+        <div class="dataset-pill" id="row-count">Loading dataset...</div>
+      </section>
+
+      <section class="overview-panel" aria-label="Dataset field summary">
+        <div class="panel-header">
+          <div>
+            <h2>Field Overview</h2>
+            <p>Numeric columns show minimum, average, and maximum. Categorical columns show unique values.</p>
+          </div>
+          <label class="field-filter">
+            <span>Show</span>
+            <select id="field-type-filter">
+              <option value="all">All fields</option>
+              <option value="numeric">Numeric</option>
+              <option value="categorical">Categorical</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="summary-grid" id="summary-grid"></div>
+      </section>
+
+      <section class="detail-panel" aria-label="Selected field detail">
+        <div class="detail-copy">
+          <p class="eyebrow">Selected Field</p>
+          <h2 id="detail-title">Choose a field</h2>
+          <p id="detail-description">Click any card above to inspect its range or category distribution.</p>
+        </div>
+        <div class="detail-visual" id="detail-visual"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
